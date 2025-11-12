@@ -1,0 +1,134 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  margin: 0;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#loading {
+  font-size: 1.5rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+/* @font-face {
+  font-family: 'KFGQPC Hafs Uthmanic Script';
+  src: url('path/to/kfgqpc_hafs_uthmanic_script.ttf') format('truetype');
+} */
+
+#arabic {
+  font-family: 'Scheherazade New', serif;
+  font-size: 2.7rem;
+  line-height: 1.9;
+  direction: rtl;
+  margin-bottom: 1rem;
+}
+
+#english{
+  font-family: cursive;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+} 
+
+#tafsir{
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+} 
+
+
+#reference {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+
+/* Buttons */
+button {
+  margin: 0.5rem 0.5rem 0 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Save button style */
+#saveVerse {
+  background-color: rgba(15, 13, 13, 0.6);
+  color: #fff;
+}
+#saveVerse:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Toggle button style */
+#toggleSaved {
+  background-color: rgba(255,255,255,0.2);
+  color: #fff;
+}
+#toggleSaved:hover {
+  background-color: rgba(255,255,255,0.4);
+}
+
+/* Saved panel */
+#savedPanel {
+  margin-top: 1rem;
+  max-height: 300px;
+  overflow-y: auto;
+  text-align: left;
+  padding: 1rem;
+  background: rgba(0,0,0,0.4);
+  border-radius: 15px;
+}
+.hidden {
+  display: none;
+}
+
+ul#savedVerses {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul#savedVerses li {
+  background: rgba(255,255,255,0.1);
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border-radius: 5px;
+  position: relative;
+}
+
+/* Delete button */
+li button.deleteVerse {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  padding: 2px 6px;
+  background-color: rgba(255,0,0,0.7);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+li button.deleteVerse:hover {
+  background-color: rgba(255,0,0,0.9);
+}

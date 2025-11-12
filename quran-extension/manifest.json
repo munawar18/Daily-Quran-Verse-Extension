@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Daily Quran Verse",
+  "version": "1.0",
+  "description": "Displays a random Quran verse with translation and tafsir in each new tab. Allows saving favorite verses.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.alquran.cloud/*",
+    "https://api.quran.com/*"
+  ]
+}

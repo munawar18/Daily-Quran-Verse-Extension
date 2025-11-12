@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qur'an Verse of the Day</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Scheherazade+New&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="loading">Loading verse...</div>
+
+      <h1 id="arabic"></h1>
+      <p id="english"></p>
+      <p id="reference"></p>
+      <p id="tafsir"></p>
+
+      <button id="saveVerse">⭐ Save Verse</button>
+      <button id="toggleSaved">📂 Saved Verses</button>
+
+      <div id="savedPanel" class="hidden">
+        <ul id="savedVerses"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
